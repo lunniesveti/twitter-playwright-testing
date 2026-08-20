@@ -1,0 +1,17 @@
+# --- Node / Playwright ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json.bak
+
+# --- Playwright artifacts ---
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
